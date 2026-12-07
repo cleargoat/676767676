@@ -1,0 +1,15 @@
+CLEARUTILS - Mod Forge 1.20.1 (47.x)  [espectador al morir + tormenta + VHS]
+
+ESPECTADOR AL MORIR
+Al morir, el jugador reaparece solo como espectador pegado a un jugador vivo.
+A = anterior, D = siguiente. No puede ver el mapa libremente.
+
+COMANDOS (solo OP)
+/clearutils activar | desactivar | estado
+/clearutils tormenta iniciar <radioInicial> <radioFinal> <segundos> [x z]
+/clearutils tormenta parar
+/clearutils vhs on|off [jugadores]      ej: /clearutils vhs on @a
+
+COMPILAR (GitHub Actions)
+gradle build   ->  build/libs/clearutils-1.0.0.jar
+Ponerlo en /mods del servidor Y de los clientes.
